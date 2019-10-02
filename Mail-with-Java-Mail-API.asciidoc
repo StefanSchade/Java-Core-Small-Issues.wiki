@@ -1,0 +1,1 @@
+https://www.genuinecoder.com/send-email-from-java-application-using-java-mail-api/
